@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2d2dcb627c7ea37063431db0cccbaebef4c65709
 expenses=[]
 def add_expense():
     description=input("Enter expense description: ").strip()
@@ -50,4 +53,8 @@ def main():
         else:
             print("Invalid choice. Please enter a number from 1 to 4.")
 if __name__=="__main__":
+<<<<<<< HEAD
     main()
+=======
+    main()
+>>>>>>> 2d2dcb627c7ea37063431db0cccbaebef4c65709

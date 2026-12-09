@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2d2dcb627c7ea37063431db0cccbaebef4c65709
 class Calculator:
     def add(self, a, b):
         return a + b
@@ -50,8 +53,12 @@ def main():
         if result is not None:
             print(f"Result: {result}")
 if __name__ == "__main__":
+<<<<<<< HEAD
     main()
 
 
 
 
+=======
+    main()
+>>>>>>> 2d2dcb627c7ea37063431db0cccbaebef4c65709

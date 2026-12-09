@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2d2dcb627c7ea37063431db0cccbaebef4c65709
 FILENAME="todos.txt"
 def load_todos():
     try:
@@ -53,4 +56,7 @@ def main():
             print("Invalid choice. Please enter a number from 1 to 3.")
 if __name__=="__main__":
     main()
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2d2dcb627c7ea37063431db0cccbaebef4c65709
